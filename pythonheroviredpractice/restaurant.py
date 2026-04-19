@@ -20,3 +20,12 @@ def calculate_restaurant_bill(meal_cost):
 amount = float(input("Enter the cost : "))
 
 print( f"Return : {calculate_restaurant_bill(amount)} ")
+
+#Enter the cost : 2000
+# Meal Cost: 2000.0
+# Service Charge (10%): 200.0
+# Amount after Service: 2200.0
+# Tax (5%): 110.0
+# Tip (5%): 110.0
+# Total Bill: 2420.0
+# Return : 2420.0 

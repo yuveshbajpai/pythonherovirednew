@@ -32,3 +32,10 @@ password = input("Enter password: ")
 
 result = authenticate(username, password)
 print("Return:", result)
+
+# output
+
+# Enter username: yuveshbajpai
+# Enter password: Qwerty1234
+# Login successful
+# Return: True

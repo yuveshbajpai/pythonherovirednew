@@ -26,3 +26,14 @@ def atm_withdrawal(withdrawal_amount):
 amount=float(input("Enter the amount:"))
 
 print(f"Return : {atm_withdrawal(amount)} ")
+
+# output
+# Enter the amount:550
+# Error: Withdrawal amount must be multiple of 500
+# Return : False 
+
+
+# Enter the amount:2500
+# Withdrawal successful. Amount: 2500.0
+# Remaining balance: 2500.0
+# Return : True 
